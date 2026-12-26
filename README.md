@@ -16,6 +16,14 @@ You’ll need your own legally obtained copy of **Pokémon FireRed USA v1.0**. T
 
 > **Testing status** — The patch and an existing finished game matched their recorded checksums. Earlier clean-base reconstruction was documented. A fresh installation from this public download, cold boot and save/reload have not been independently repeated for launch. Full campaign, Delta, physical hardware, older-save migration, long-term saves, postgame return routes and a 386-caught run on one save remain unconfirmed.
 
+## What's next • v1.5.0 Definitive Edition
+
+The next major update is in development. v1.5.0 is planned to expand the roster from 386 to **415 obtainable Pokémon**, including 22 evolutions and seven baby Pokémon, alongside compatible graphics, approved ability additions and a full trainer-roster review.
+
+The work is still underway. The current public download remains **v1.4.0**. There is no v1.5.0 release date or download yet.
+
+[Follow the v1.5.0 development roadmap](ROADMAP.md#in-development--v150-definitive-edition).
+
 ## Your first few hours
 
 - **Look around Viridian Forest.** Bulbasaur has a 1% chance to appear in a land encounter. Each of the nine Kanto, Johto and Hoenn starters has a spot like this.
