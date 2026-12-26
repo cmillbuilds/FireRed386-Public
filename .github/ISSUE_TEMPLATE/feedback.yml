@@ -1,0 +1,29 @@
+name: Player feedback
+description: Suggest an improvement, correct a guide or share a compatibility result.
+title: '[Feedback] '
+body:
+- type: markdown
+  attributes:
+    value: Please search existing issues first. Reports are public. Do not include ROMs, download links to
+      games, BIOS files, saves or personal information.
+- type: textarea
+  id: context
+  attributes:
+    label: Version and context
+    description: Include the device and game version, or the specific guide and section.
+  validations:
+    required: true
+- type: textarea
+  id: observation
+  attributes:
+    label: What did you notice?
+    description: Describe the situation. For a battle include the starter, team and levels.
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Suggested change or result
+    description: What should change and why? For compatibility reports, explain what worked and what you tested.
+  validations:
+    required: true

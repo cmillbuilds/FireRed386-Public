@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a crash, blocked route, save problem or unexpected behavior.
+title: '[Bug] '
+body:
+- type: markdown
+  attributes:
+    value: Please search existing issues first. Reports are public. Do not include ROMs, download links to
+      games, BIOS files, saves or personal information.
+- type: input
+  id: version
+  attributes:
+    label: Game version and finished CRC32
+    description: Include the patch version and CRC32 if available. Never attach the game file.
+  validations:
+    required: true
+- type: input
+  id: setup
+  attributes:
+    label: Device and emulator
+    description: Include your operating system, emulator version or hardware, speed settings and any cheats.
+  validations:
+    required: true
+- type: textarea
+  id: save
+  attributes:
+    label: Save history
+    description: New game or migrated save? Include the previous version and whether you used a save state.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: Include the map, floor, badges, story progress and the shortest safe sequence.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior
+    description: What did you expect?
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual behavior
+    description: What happened? How often? Mention whether a cold restart changed anything.
+  validations:
+    required: true
