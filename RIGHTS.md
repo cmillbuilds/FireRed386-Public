@@ -1,8 +1,8 @@
 # Rights and distribution
 
-FireRed386 is an independent, unofficial fan project by Cmill. Nintendo, Game Freak, Creatures and The Pokémon Company have no affiliation with this project and have not sponsored or endorsed it.
+FireRed386 is an independent, unofficial fan project by Cmill Builds. Nintendo, Game Freak, Creatures and The Pokémon Company have no affiliation with this project and have not sponsored or endorsed it.
 
-Pokémon, Pokémon FireRed, character names, game graphics, music, trademarks and other pre-existing material belong to their respective rights holders. Cmill claims no ownership of those works. Copyright in original FireRed386 contributions remains with the respective authors to the extent those contributions are protectable.
+Pokémon, Pokémon FireRed, character names, game graphics, music, trademarks and other pre-existing material belong to their respective rights holders. Cmill Builds claims no ownership of those works. Copyright in original FireRed386 contributions remains with the respective authors to the extent those contributions are protectable.
 
 ## Distribution policy
 

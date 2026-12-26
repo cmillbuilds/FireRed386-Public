@@ -1,6 +1,6 @@
 # Credits and acknowledgments
 
-**Cmill** created and maintains FireRed386, including the encounter and evolution changes, trainer balancing, training services and postgame expansion.
+**Cmill Builds** created and maintains FireRed386, including the encounter and evolution changes, trainer balancing, training services and postgame expansion.
 
 **Pokémon FireRed** was developed by Game Freak. Credit for the original Pokémon world and game goes to its creators, including Game Freak, Nintendo and Creatures. Original names, artwork, music and game material remain with their respective rights holders.
 

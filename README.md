@@ -4,9 +4,11 @@
 
 Pick your favorite starter. You can catch the other two later. Choose a fossil in Mt. Moon. The one you left behind is waiting in Cerulean Cave.
 
-FireRed386 is Cmill’s fan-made take on Pokémon FireRed. The goal is to let you fill the National Pokédex in one adventure through Kanto and the Sevii Islands. You’ll still challenge the eight Gyms and take on the League, but the teams you face, the Pokémon you find along the way and the places you can explore after the credits have changed.
+FireRed386 is a fan project by Cmill Builds based on Pokémon FireRed. The goal is to let you fill the National Pokédex in one adventure through Kanto and the Sevii Islands. You’ll still challenge the eight Gyms and take on the League, but the teams you face, the Pokémon you find along the way and the places you can explore after the credits have changed.
 
-**[Download v1.4.0 BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.4.0/FireRed386_v1.4.0_Cumulative_from_FireRed_USA_v1.0.bps)** · [Installation and checksums](docs/INSTALLATION.md) · [Release notes](releases/v1.4.0/README.md) · [What changed](docs/FEATURES.md) · [FAQ](docs/FAQ.md)
+## [Download FireRed386 v1.4.0 for free (BPS)](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.4.0/FireRed386_v1.4.0_Cumulative_from_FireRed_USA_v1.0.bps)
+
+[Installation and checksums](docs/INSTALLATION.md) · [Release notes](releases/v1.4.0/README.md) · [What changed](docs/FEATURES.md) · [FAQ](docs/FAQ.md)
 
 You’ll need your own legally obtained copy of **Pokémon FireRed USA v1.0**. The download contains a patch only. Check that your original file has CRC32 `DD88761C` before patching.
 
@@ -43,8 +45,10 @@ The game data gives all **386 species** an acquisition route across every starte
 
 [Report a bug or suggest a change](CONTRIBUTING.md) · [Version history](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
-FireRed386 is free. You can [follow development](https://www.patreon.com/c/CmillBuilds) or [leave a one-time $5 contribution](https://www.patreon.com/CmillBuilds/posts/support-179438358). Support is optional and gives no gameplay benefits.
+All of my ROM hack releases and gameplay updates are completely free. Supporting Cmill Builds is entirely optional and helps support my time, creative projects, and development efforts. No payment is required to download or play.
+
+[Follow Cmill Builds on Patreon](https://www.patreon.com/c/CmillBuilds) · [Optional one-time $5 support](https://www.patreon.com/CmillBuilds/posts/support-179438358)
 
 [Credits](docs/CREDITS.md) · [Rights and distribution](RIGHTS.md)
 
-Independent fan project. Unaffiliated with Nintendo, Game Freak, Creatures or The Pokémon Company. No game ROM is included.
+Unofficial, independent fan project. Unaffiliated with Nintendo, Game Freak, Creatures or The Pokémon Company. No game ROM is included.
