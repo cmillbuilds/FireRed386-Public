@@ -1,32 +1,58 @@
 # FireRed386 roadmap
 
-The goal is a complete Kanto adventure that rewards exploring, collecting and building different teams. The [changelog](CHANGELOG.md) covers what is in the game. Future work has no announced release date.
+The current public release is **v1.4.0**. The next major milestone, **v1.5.0 Definitive Edition**, is in development. There is no announced release date, and v1.5.0 is not available to download yet.
 
-## Completed • v1.4.0 game content
+## Released • v1.4.0
 
 - Established single-player acquisition routes for the 386-species roster in the game data.
 - Added training services, reusable TMs, updated battle categories and revised trainer teams.
 - Added postgame destinations, legendary encounters and the Shiny Charm.
 
-## Current priority • Release and player support
+See the [v1.4.0 release notes](releases/v1.4.0/README.md), [features](docs/FEATURES.md), and [known limitations](docs/KNOWN-ISSUES.md).
 
-- Check the clean installation, in-game save and cold reload on documented setups.
-- Keep patch checksums, setup instructions, screenshots and [known limitations](docs/KNOWN-ISSUES.md) together.
-- Track reproducible problems through [player reports](CONTRIBUTING.md).
+## In development • v1.5.0 Definitive Edition
 
-## Planned • Community playtesting and quality of life
+The goal is to expand FireRed386 from 386 to **415 obtainable Pokémon** while keeping the original FireRed adventure and visual identity at its core.
 
-- Prioritize save safety, campaign progression and reliable return routes. Document compatibility by device, emulator and version.
-- Follow a full collection run, including both fossil choices across testers, and investigate discrepancies between the tables and actual play.
-- Review how players find field HM shortcuts and training services. Explore clearer menu prompts, fewer repeated inputs when using items and clearer travel directions where players get stuck.
-- Test balance changes against multiple starter choices. Any future playtest needs separate notes and verified save instructions before distribution.
+### 1. Pokémon expansion
 
-These are priorities for evaluation. Individual changes depend on testing and how well they fit the adventure.
+- Add the 22 approved evolutions of existing species and seven associated baby Pokémon.
+- Preserve all original 386 Pokémon.
+- Integrate evolution methods, required items, breeding relationships, Pokédex data and encounter availability.
+- Keep the full 415-species roster obtainable without mandatory trading.
 
-## Later • Illustrated companion guide
+### 2. Graphics and presentation
 
-Once the game data settles, build a standalone guide to routes, encounter rates, teams, item locations, evolutions, legendary quests and the postgame. Check the walkthrough against playable routes.
+- Integrate compatible front and back battle sprites, normal and shiny palettes, and party/Pokédex presentation for the 29 additions.
+- Complete icon integration and any remaining species graphics needed for a consistent in-game presentation.
+- Improve selected environments, the Pallet Research Preserve, legendary locations and the Cinnabar/Vermilion ferry area.
+- Preserve FireRed's readable GBA style rather than making unrelated or inconsistent visual changes.
 
-## Proposed • v2.0.0
+### 3. Abilities and battle mechanics
+
+- Add the approved subset of later-generation abilities and verify their actual battle effects.
+- Complete the approved species and evolution integration before final balance work.
+- Preserve the existing physical/special split and no-Fairy-type design.
+
+### 4. Trainer and boss progression
+
+- Review the full trainer roster, not only Gym Leaders and major bosses.
+- Consider the new Pokémon for ordinary route trainers, optional trainers, specialists, rivals, Team Rocket, Gym Leaders, Elite Four, Champion and rematches.
+- Use additions only where they suit the trainer's identity, theme, campaign timing and intended difficulty.
+- Revisit levels, moves, abilities, held items and competitive builds where appropriate. Avoid turning every ordinary trainer into a boss.
+
+### 5. Final integration and testing
+
+- Verify species names, sprites, palettes, icons, Pokédex display and battle rendering in-game.
+- Test evolution, encounters, storage, save persistence, progression and all three starter paths.
+- Run broad gameplay and regression testing before preparing a privately playable definitive build.
+
+These are active development goals, not claims that every item is complete. Work may be adjusted where technical testing identifies a safer or more compatible implementation.
+
+## Next • Companion guide
+
+After the v1.5.0 game is complete and its content is stable, prepare an illustrated companion guide covering routes, encounter rates, evolutions, trainer teams, legendary quests and postgame content.
+
+## Later • v2.0.0
 
 Reserved for future discussion. Scope, feasibility and acceptance criteria would need their own review before work begins.
