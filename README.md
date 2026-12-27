@@ -1,8 +1,16 @@
 # FireRed386 · v1.5.0 Definitive Edition
 
-[Download the cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Cumulative.bps) · [Installation and evolution guide](releases/v1.5.0/) · [Trainer teams](releases/v1.5.0/Teams.csv) · [Hidden items](releases/v1.5.0/Hidden.csv) · [Credits](releases/v1.5.0/CREDITS.md)
+**v1.5.0 TM revision · D4A94058**
 
-Use your own unmodified FireRed USA v1.0 (CRC32 `DD88761C`). Apply once to produce a 32 MiB game (CRC32 `9C3BED68`). Back up your save and start fresh. Full campaign, migration, Delta and AYN Thor testing remain open.
+Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
+
+[TM locations and compatibility](releases/v1.5.0/Machines.csv) · [Level-up and egg moves](releases/v1.5.0/Moves.csv) · [Trainer teams](releases/v1.5.0/Teams.csv)
+
+[Upgrade from 9C3BED68](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-9C3BED68.bps)
+
+[Download the cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-Cumulative.bps) · [Installation and evolution guide](releases/v1.5.0/) · [Trainer teams](releases/v1.5.0/Teams.csv) · [Hidden items](releases/v1.5.0/Hidden.csv) · [Credits](releases/v1.5.0/CREDITS.md)
+
+Use your own unmodified FireRed USA v1.0 (CRC32 `DD88761C`). Apply once to produce a 32 MiB game (CRC32 `D4A94058`). Back up your save and start fresh. Full campaign, migration, Delta and AYN Thor testing remain open.
 
 Choose your starter in Oak’s lab or catch one in the Pallet Research Preserve. The Pokédex now includes 415 Pokémon. Look for the Headbutt tutor in Viridian Forest, evolution supplies in Celadon and Bottle Caps at Indigo Plateau. Visit Cinnabar to unlock two-way travel with Vermilion.
 

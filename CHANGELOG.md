@@ -1,5 +1,11 @@
 # FireRed386 changelog
 
+**v1.5.0 TM revision · D4A94058**
+
+Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
+
+[TM locations and compatibility](releases/v1.5.0/Machines.csv) · [Level-up and egg moves](releases/v1.5.0/Moves.csv) · [Trainer teams](releases/v1.5.0/Teams.csv)
+
 ## v1.5.0 Definitive Edition · 2026-12-26
 
 Added 22 evolutions and seven babies, the Preserve opening, trainer and rival updates, hidden evolution supplies, Bottle Caps, a Headbutt tree and tutor, party shortcuts, the Pallet guide and a revised Cinnabar ferry. [Installation, checksums and test coverage](releases/v1.5.0/).
