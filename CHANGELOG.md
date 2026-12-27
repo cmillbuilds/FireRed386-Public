@@ -1,3 +1,8 @@
+## v1.5.1
+
+- New static title artwork and early Running Shoes from Mom; Pewter aide removed with progression fallback retained.
+- [Latest patches and checksums](releases/v1.5.1/README.md). Full campaign and save migration testing remain open.
+
 # FireRed386 changelog
 
 **v1.5.0 TM revision · D4A94058**
