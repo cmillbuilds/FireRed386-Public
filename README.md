@@ -1,10 +1,10 @@
-# FireRed386 · v1.5.0 Definitive Edition
+# FireRed386 · v1.5.1 Definitive Edition
 
 > **v1.5.1 quality-of-life update:** [Cumulative BPS](releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps) · [Upgrade from D4A94058](releases/v1.5.1/FireRed386-v1.5.1-Upgrade-D4A94058.bps) · [Release notes and checksums](releases/v1.5.1/README.md)
 >
 > New title artwork and Running Shoes from Mom. The v1.5.0 release and all reference data remain available below.
 
-**[Download the free player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition.zip)** · [Installation and checksums](docs/INSTALLATION.md) · [Player guides](#player-guides)
+**[Download the latest cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps)** · [Installation and checksums](docs/INSTALLATION.md) · [Player guides](#player-guides)
 
 FireRed386 is a single-player Pokémon FireRed hack for Game Boy Advance. You still take on Kanto’s eight Gyms, chase Team Rocket and head for the Indigo Plateau. What changes is who you can bring with you, how you train them and what’s waiting after the League.
 
@@ -12,14 +12,14 @@ I started with a simple goal. I wanted to catch all **386 Pokémon from the firs
 
 ## Which patch do I use?
 
-The ZIP includes two BPS patches, instructions and reference tables. **Apply only one patch** to a copy of your game.
+The latest release provides two BPS patches. **Apply only one patch** to a copy of your game.
 
 | Your starting game | CRC32 | Patch |
 | --- | --- | --- |
-| Original FireRed USA v1.0 | `DD88761C` | [Cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition-Cumulative.bps) |
-| Earlier FireRed386 v1.5.0 build | `9C3BED68` | [Upgrade BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition-Upgrade-from-9C3BED68.bps) |
+| Original FireRed USA v1.0 | `DD88761C` | [Cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps) |
+| Released FireRed386 v1.5.0 | `D4A94058` | [Upgrade BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Upgrade-D4A94058.bps) |
 
-The finished game is 32 MiB with CRC32 **`D4A94058`**. If you’re coming from v1.4.0, start with your original FireRed USA v1.0 file. Back up your battery save, start a fresh game and enable the emulator clock for time-based evolutions. No ROM is included.
+The finished game is 32 MiB with CRC32 **`7CB47925`**. If you’re coming from v1.4.0, start with your original FireRed USA v1.0 file. Back up your battery save, start a fresh game and enable the emulator clock for time-based evolutions. No ROM is included.
 
 ## What changes from the original FireRed?
 
