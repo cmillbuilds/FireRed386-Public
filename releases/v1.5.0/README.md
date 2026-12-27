@@ -1,5 +1,7 @@
 # FireRed386 v1.5.0 Definitive Edition · TM revision
 
+[Download the player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM.zip) · Includes both patches, instructions and reference tables. Apply only the patch matching your game.
+
 Cmill Builds · December 26, 2026 · Game Boy Advance
 
 ## Install from FireRed USA v1.0

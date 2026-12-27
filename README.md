@@ -1,5 +1,7 @@
 # FireRed386 · v1.5.0 Definitive Edition
 
+[Download the player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM.zip) · Includes both patches, instructions and reference tables. Apply only the patch matching your game.
+
 **v1.5.0 TM revision · D4A94058**
 
 Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
