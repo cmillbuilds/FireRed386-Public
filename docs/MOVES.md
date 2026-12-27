@@ -1,3 +1,5 @@
+> **Historical reference (v1.4.0).** This page is preserved for earlier builds; it is not a complete v1.5.0 guide. For the current Definitive Edition (CRC32 `D4A94058`), use the [current release guide](../releases/v1.5.0/README.md), [trainer teams](../releases/v1.5.0/Teams.csv), [added moves](../releases/v1.5.0/Moves.csv) and [TM compatibility](../releases/v1.5.0/Machines.csv).
+
 # Move categories
 
 Check a move’s category before choosing a nature or investing EVs. Physical attacks use Attack and Defense. Special attacks use Special Attack and Special Defense. Status moves cover non-damaging effects. The table follows the game’s category flags, including moves with unusual damage rules.

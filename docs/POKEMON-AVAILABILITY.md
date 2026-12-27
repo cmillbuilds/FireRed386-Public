@@ -1,3 +1,5 @@
+> **Historical reference (v1.4.0).** This page is preserved for earlier builds; it is not a complete v1.5.0 guide. For the current Definitive Edition (CRC32 `D4A94058`), use the [current release guide](../releases/v1.5.0/README.md), [trainer teams](../releases/v1.5.0/Teams.csv), [added moves](../releases/v1.5.0/Moves.csv) and [TM compatibility](../releases/v1.5.0/Machines.csv).
+
 # Where to find all 386 Pokémon
 
 [Wild encounters by map](ENCOUNTERS.md) · [Stats and moves](SPECIES.md) · [Evolution methods](EVOLUTION-GUIDE.md) · [Postgame](POSTGAME.md)

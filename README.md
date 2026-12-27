@@ -112,11 +112,11 @@ Start with the [v1.5.0 guide](releases/v1.5.0/), [evolution item locations](rele
 
 **Testing status** · Patch reconstruction and targeted emulator checks passed. A full campaign, catching all 415 on one save, older-save migration, Delta and AYN Thor still need verification. [Read the test notes](releases/v1.5.0/#test-coverage-and-limits).
 
-The following v1.4.0 references cover the original 386 and earlier mechanics. Use the v1.5.0 guide above for current odds, items, teams and additions.
+**Historical references:** The following v1.4.0 references cover the original 386 and earlier mechanics. Use the v1.5.0 guide above for current odds, items, teams and additions.
 
 | I want to… | Guide |
 | --- | --- |
-| See the main changes | [Features](docs/FEATURES.md) · [Controls, items and training](docs/ITEMS-AND-MECHANICS.md) |
+| See the main changes | [Features (v1.5.0)](docs/FEATURES.md) · [Controls, items and training (v1.5.0 plus historical notes)](docs/ITEMS-AND-MECHANICS.md) |
 | Find a Pokémon | [All 386 routes](docs/POKEMON-AVAILABILITY.md) · [Wild encounters by map](docs/ENCOUNTERS.md) |
 | Evolve a Pokémon | [Evolution methods and fossils](docs/EVOLUTION-GUIDE.md) |
 | Plan a team | [Types, abilities, stats and learnsets](docs/SPECIES.md) · [Move categories](docs/MOVES.md) |

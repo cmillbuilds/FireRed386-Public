@@ -18,7 +18,7 @@ Cmill Builds · December 26, 2026 · Game Boy Advance
 | Cumulative BPS | 1,916,315 | See BPS footer | `917f2d96ff4dbf7d27b0a311a83dec449646cb20c8543b1ea2ed4d45a336c5a7` |
 | Patched game | 33,554,432 | D4A94058 | `cb2e0c06314668d03dc7e6aada16bf659d37d1f49b007ec4a3d3112afb41171f` |
 
-Already on the earlier v1.5.0 build with CRC32 `9C3BED68`? Apply only `FireRed386-v1.5.0-TM-9C3BED68.bps` to a copy of that game instead. Older patch filenames without the TM suffix lead to earlier builds.
+Already on the earlier v1.5.0 build with CRC32 `9C3BED68`? Apply only `FireRed386-v1.5.0-TM-9C3BED68.bps` to a copy of that game instead. Older patch filenames without the TM suffix lead to earlier builds. In particular, `FireRed386-v1.5.0-Cumulative.bps` produces the archived pre-TM build `9C3BED68`, not the current build. Use `FireRed386-v1.5.0-TM-Cumulative.bps` for a clean installation.
 
 ## Eight reusable TMs
 

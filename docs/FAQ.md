@@ -24,11 +24,11 @@ Compatibility and migration testing remain open. Start fresh for the lowest risk
 
 ### Can I collect everything without a trade?
 
-The Pokédex has 415 entries. See the [additional evolution routes](../releases/v1.5.0/). Some routes require the postgame. A single-save completion run remains unconfirmed. [Look up your missing species](POKEMON-AVAILABILITY.md).
+The Pokédex has 415 entries. See the [additional evolution routes](../releases/v1.5.0/). Some routes require the postgame. A single-save completion run remains unconfirmed. [Earlier 386-species availability guide](POKEMON-AVAILABILITY.md) (historical; does not cover all 415).
 
 ### Did I miss my chance at a starter or fossil?
 
-Each first-form starter appears in a distinct 1% land encounter. The other Mt. Moon fossil is in Cerulean Cave. [Fossil guide](EVOLUTION-GUIDE.md#fossils)
+Each first-form starter appears in a distinct 1% land encounter. The other Mt. Moon fossil is in Cerulean Cave. [Historical fossil guide](EVOLUTION-GUIDE.md#fossils)
 
 ### Why won’t an HM appear?
 
@@ -36,7 +36,7 @@ Check the badge, HM possession and compatibility. Press SELECT in the Pokémon�
 
 ### Can I retry a legendary?
 
-Leave and re-enter after a failed encounter. Birth Island requires the puzzle again. A registered catch closes the encounter. [Recovery details](POSTGAME.md#encounter-recovery)
+Leave and re-enter after a failed encounter. Birth Island requires the puzzle again. A registered catch closes the encounter. [Earlier recovery reference](POSTGAME.md#encounter-recovery); the full v1.5.0 campaign is not yet verified.
 
 ### Do I need to pay or join Patreon?
 

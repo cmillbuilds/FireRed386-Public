@@ -1,3 +1,5 @@
+> **Historical reference (v1.4.0).** This page is preserved for earlier builds; it is not a complete v1.5.0 guide. For the current Definitive Edition (CRC32 `D4A94058`), use the [current release guide](../releases/v1.5.0/README.md), [trainer teams](../releases/v1.5.0/Teams.csv), [added moves](../releases/v1.5.0/Moves.csv) and [TM compatibility](../releases/v1.5.0/Machines.csv).
+
 # Wild encounters by map
 
 Search for a route, cave or floor. Rates apply once an encounter occurs using that method. A 1% land rate means about one in a hundred land encounters over many attempts. Each method has its own pool. Levels show the lowest and highest possible rolls.

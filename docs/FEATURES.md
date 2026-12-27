@@ -1,12 +1,16 @@
-**v1.5.0 TM revision · D4A94058**
+# FireRed386 v1.5.0 features
 
-Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
+The [complete feature overview](../README.md) compares Definitive Edition with the original game. For installation, the new species and evolution paths, new TMs and current testing status, see the [release guide](../releases/v1.5.0/README.md).
 
-[TM locations and compatibility](../releases/v1.5.0/Machines.csv) · [Level-up and egg moves](../releases/v1.5.0/Moves.csv) · [Trainer teams](../releases/v1.5.0/Teams.csv)
+## Current reference
 
-> **v1.5.0** · [Current guide](../releases/v1.5.0/) · [Trainer teams](../releases/v1.5.0/Teams.csv). The reference below covers v1.4.0.
+- 415 Pokédex entries, including 22 additional evolutions and seven babies.
+- Pallet Research Preserve, nine first-form starter encounters, and revised trainer lineups.
+- 68 added moves with level-up sources, eight additional reusable TMs, and 45 of the added moves used by mapped opponents.
+- Eleven new evolution items, Bottle Caps, and two-way Cinnabar ferry travel.
+- Physical/special split, reusable original TMs, training services, field HM shortcuts and other quality-of-life changes detailed in the main README.
 
-# What changes in v1.4.0
+## Historical feature overview (v1.4.0)
 
 ## Collect across three generations
 

@@ -1,12 +1,18 @@
-**v1.5.0 TM revision · D4A94058**
+# Controls, items and training: v1.5.0
 
-Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
+**Current build: `D4A94058`.** For the full current item and evolution list, see the [release guide](../releases/v1.5.0/README.md).
 
-[TM locations and compatibility](../releases/v1.5.0/Machines.csv) · [Level-up and egg moves](../releases/v1.5.0/Moves.csv) · [Trainer teams](../releases/v1.5.0/Teams.csv)
+- 50 original reusable TMs remain in the TM Case; eight extra reusable TMs are used via Bag → Items. [Locations and compatibility](../releases/v1.5.0/Machines.csv).
+- Eleven new evolution items are sold in Celadon and found as hidden pickups. [Hidden locations](../releases/v1.5.0/Hidden.csv).
+- Bottle Cap: ₽5,000 at Indigo Plateau, raises the first imperfect IV to 31. Gold Bottle Cap: ₽25,000, raises all six.
+- Rare Candy limits by badge count (0–8): 16, 28, 36, 42, 48, 48, 54, 60, 100.
+- Shiny odds: 1/512 without Charm, 1/128 with Charm for eligible new Pokémon.
+- Headbutt tutor in southern Viridian Forest; party Rename, HM information shortcut and Pallet guide.
+- Two-way Cinnabar–Vermilion ferry after visiting Cinnabar.
 
-> **v1.5.0** · [Current guide](../releases/v1.5.0/) · [Trainer teams](../releases/v1.5.0/Teams.csv). The reference below covers v1.4.0.
+## Historical v1.4.0 mechanics
 
-# Controls, items and training
+The following earlier reference is retained; where it conflicts with the current release guide, the current guide takes precedence.
 
 ## Shortcuts
 
