@@ -1,28 +1,10 @@
-# FireRed386
+# FireRed386 · v1.5.0 Definitive Edition
 
-**Pokémon FireRed • Game Boy Advance • v1.4.0**
+[Download the cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Cumulative.bps) · [Installation and evolution guide](releases/v1.5.0/) · [Trainer teams](releases/v1.5.0/Teams.csv) · [Hidden items](releases/v1.5.0/Hidden.csv) · [Credits](releases/v1.5.0/CREDITS.md)
 
-Pick your favorite starter. You can catch the other two later. Choose a fossil in Mt. Moon. The one you left behind is waiting in Cerulean Cave.
+Use your own unmodified FireRed USA v1.0 (CRC32 `DD88761C`). Apply once to produce a 32 MiB game (CRC32 `9C3BED68`). Back up your save and start fresh. Full campaign, migration, Delta and AYN Thor testing remain open.
 
-FireRed386 is a fan project by Cmill Builds based on Pokémon FireRed. The goal is to let you fill the National Pokédex in one adventure through Kanto and the Sevii Islands. You’ll still challenge the eight Gyms and take on the League, but the teams you face, the Pokémon you find along the way and the places you can explore after the credits have changed.
-
-## [Download FireRed386 v1.4.0 for free (BPS)](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.4.0/FireRed386_v1.4.0_Cumulative_from_FireRed_USA_v1.0.bps)
-
-[Installation and checksums](docs/INSTALLATION.md) · [Release notes](releases/v1.4.0/README.md) · [What changed](docs/FEATURES.md) · [FAQ](docs/FAQ.md)
-
-You’ll need your own legally obtained copy of **Pokémon FireRed USA v1.0**. The download contains a patch only. Check that your original file has CRC32 `DD88761C` before patching.
-
-![Cinnabar ferry](assets/screenshots/01-cinnabar-ferry.png) ![Indigo Plateau west stairs](assets/screenshots/02-indigo-plateau.png)
-
-> **Testing status** — The patch and an existing finished game matched their recorded checksums. Earlier clean-base reconstruction was documented. A fresh installation from this public download, cold boot and save/reload have not been independently repeated for launch. Full campaign, Delta, physical hardware, older-save migration, long-term saves, postgame return routes and a 386-caught run on one save remain unconfirmed.
-
-## What's next • v1.5.0 Definitive Edition
-
-The next major update is in development. v1.5.0 is planned to expand the roster from 386 to **415 obtainable Pokémon**, including 22 evolutions and seven baby Pokémon, alongside compatible graphics, approved ability additions and a full trainer-roster review.
-
-The work is still underway. The current public download remains **v1.4.0**. There is no v1.5.0 release date or download yet.
-
-[Follow the v1.5.0 development roadmap](ROADMAP.md#in-development--v150-definitive-edition).
+Choose your starter in Oak’s lab or catch one in the Pallet Research Preserve. The Pokédex now includes 415 Pokémon. Look for the Headbutt tutor in Viridian Forest, evolution supplies in Celadon and Bottle Caps at Indigo Plateau. Visit Cinnabar to unlock two-way travel with Vermilion.
 
 ## Your first few hours
 
@@ -35,9 +17,11 @@ The work is still underway. The current public download remains **v1.4.0**. Ther
 
 Fourteen additional encounters are spread across 13 postgame destinations. Look for a staircase west of the League entrance, a captain on Cinnabar’s southern beach and a set of linked stone doors. The guide below keeps puzzle solutions behind a spoiler toggle.
 
-The game data gives all **386 species** an acquisition route across every starter and first-fossil choice, without link trades or outside events. A full 386-caught playthrough on one save still needs confirmation.
-
 ## Player guides
+
+[Definitive Edition guide](releases/v1.5.0/) · [Team details](releases/v1.5.0/Teams.csv) · [FAQ](docs/FAQ.md)
+
+The following reference pages cover the earlier v1.4.0 release. Use the v1.5.0 tables above for current teams and new evolutions.
 
 | I want to… | Guide |
 | --- | --- |

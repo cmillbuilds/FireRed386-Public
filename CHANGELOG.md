@@ -1,4 +1,9 @@
-# Version history
+# FireRed386 changelog
+
+## v1.5.0 Definitive Edition · 2026-12-26
+
+Added 22 evolutions and seven babies, the Preserve opening, trainer and rival updates, hidden evolution supplies, Bottle Caps, a Headbutt tree and tutor, party shortcuts, the Pallet guide and a revised Cinnabar ferry. [Installation, checksums and test coverage](releases/v1.5.0/).
+
 
 ## In development • v1.5.0 Definitive Edition
 

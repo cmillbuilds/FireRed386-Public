@@ -18,7 +18,7 @@ Compatibility and migration testing remain open. Start fresh for the lowest risk
 
 ### Can I collect everything without a trade?
 
-The data model covers all 386 species without trading. Some routes require the postgame. A single-save completion run remains unconfirmed. [Look up your missing species](POKEMON-AVAILABILITY.md).
+The Pokédex has 415 entries. See the [additional evolution routes](../releases/v1.5.0/). Some routes require the postgame. A single-save completion run remains unconfirmed. [Look up your missing species](POKEMON-AVAILABILITY.md).
 
 ### Did I miss my chance at a starter or fossil?
 

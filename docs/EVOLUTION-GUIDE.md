@@ -1,3 +1,5 @@
+> **v1.5.0** · [Current guide](../releases/v1.5.0/) · [Trainer teams](../releases/v1.5.0/Teams.csv). The reference below covers v1.4.0.
+
 # Evolution and fossil guide
 
 ## Former trade evolutions
