@@ -1,6 +1,6 @@
 [Download cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-Cumulative.bps) · [Release files](../releases/v1.5.0/)
 
-[Download the player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM.zip) · Includes both patches, instructions and reference tables. Apply only the patch matching your game.
+[Download the player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition.zip) · Includes both patches, instructions and reference tables. Apply only the patch matching your game.
 
 # FireRed386 v1.5.0 Definitive Edition · TM revision
 

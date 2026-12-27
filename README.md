@@ -1,6 +1,6 @@
 # FireRed386 · v1.5.0 Definitive Edition
 
-**[Download the free player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM.zip)** · [Installation and checksums](docs/INSTALLATION.md) · [Player guides](#player-guides)
+**[Download the free player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition.zip)** · [Installation and checksums](docs/INSTALLATION.md) · [Player guides](#player-guides)
 
 FireRed386 is a single-player Pokémon FireRed hack for Game Boy Advance. You still take on Kanto’s eight Gyms, chase Team Rocket and head for the Indigo Plateau. What changes is who you can bring with you, how you train them and what’s waiting after the League.
 
