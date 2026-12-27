@@ -1,41 +1,121 @@
 # FireRed386 · v1.5.0 Definitive Edition
 
-[Download the player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM.zip) · Includes both patches, instructions and reference tables. Apply only the patch matching your game.
+**[Download the free player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM.zip)** · [Installation and checksums](docs/INSTALLATION.md) · [Player guides](#player-guides)
 
-**v1.5.0 TM revision · D4A94058**
+FireRed386 is a single-player Pokémon FireRed hack for Game Boy Advance. You still take on Kanto’s eight Gyms, chase Team Rocket and head for the Indigo Plateau. What changes is who you can bring with you, how you train them and what’s waiting after the League.
 
-Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
+I started with a simple goal. I wanted to catch all **386 Pokémon from the first three generations** in one game, without trading. The name stuck. Definitive Edition brings the Pokédex to **415** with seven baby Pokémon and 22 later evolutions from those same families.
 
-[TM locations and compatibility](releases/v1.5.0/Machines.csv) · [Level-up and egg moves](releases/v1.5.0/Moves.csv) · [Trainer teams](releases/v1.5.0/Teams.csv)
+## Which patch do I use?
 
-[Upgrade from 9C3BED68](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-9C3BED68.bps)
+The ZIP includes two BPS patches, instructions and reference tables. **Apply only one patch** to a copy of your game.
 
-[Download the cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-Cumulative.bps) · [Installation and evolution guide](releases/v1.5.0/) · [Trainer teams](releases/v1.5.0/Teams.csv) · [Hidden items](releases/v1.5.0/Hidden.csv) · [Credits](releases/v1.5.0/CREDITS.md)
+| Your starting game | CRC32 | Patch |
+| --- | --- | --- |
+| Original FireRed USA v1.0 | `DD88761C` | [Cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-Cumulative.bps) |
+| Earlier FireRed386 v1.5.0 build | `9C3BED68` | [Upgrade BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-9C3BED68.bps) |
 
-Use your own unmodified FireRed USA v1.0 (CRC32 `DD88761C`). Apply once to produce a 32 MiB game (CRC32 `D4A94058`). Back up your save and start fresh. Full campaign, migration, Delta and AYN Thor testing remain open.
+The finished game is 32 MiB with CRC32 **`D4A94058`**. If you’re coming from v1.4.0, start with your original FireRed USA v1.0 file. Back up your battery save, start a fresh game and enable the emulator clock for time-based evolutions. No ROM is included.
 
-Choose your starter in Oak’s lab or catch one in the Pallet Research Preserve. The Pokédex now includes 415 Pokémon. Look for the Headbutt tutor in Viridian Forest, evolution supplies in Celadon and Bottle Caps at Indigo Plateau. Visit Cinnabar to unlock two-way travel with Vermilion.
+## What changes from the original FireRed?
 
-## Your first few hours
+### Choose your first partner
 
-- **Look around Viridian Forest.** Bulbasaur has a 1% chance to appear in a land encounter. Each of the nine Kanto, Johto and Hoenn starters has a spot like this.
-- **Check your moves before Brock.** Physical and Special categories depend on the move. Open the summary to see which attacking stat matters.
-- **Try a TM on someone new.** All 50 are reusable. Once you have the right badge, HM and compatible Pokémon, you can use a field move without giving up a battle move.
-- **Visit the Cerulean Pokémon Center.** Relearn a move, change a nature or adjust your training. Press A on the Skills page to see IVs and EVs.
+Take Bulbasaur, Charmander or Squirtle from Oak, or head into the **Pallet Research Preserve**. You get 30 Safari Balls and 36 habitats to explore. Run from anything you don’t want. Your first catch becomes your starter.
 
-## Beyond the League
+All nine Kanto, Johto and Hoenn starters also have rare wild encounters. If you picked Charmander and still want Bulbasaur, try the grass in Viridian Forest. It has a 1% encounter rate there.
 
-Fourteen additional encounters are spread across 13 postgame destinations. Look for a staircase west of the League entrance, a captain on Cinnabar’s southern beach and a set of linked stone doors. The guide below keeps puzzle solutions behind a spoiler toggle.
+### Complete more families on one save
+
+- Wild encounters across Kanto and the Sevii Islands include Pokémon from all three original regions. All five fossils have acquisition routes, so the choice in Mt. Moon won’t permanently lock you out of the other fossil.
+- Former trade evolutions have single-player methods. You can evolve Pokémon outside the Kanto Pokédex before getting the National Dex.
+- Eleven new evolution items are hidden around the world and sold in Celadon. Some Pokémon evolve through friendship, time of day, a move they know, a party member or a specific location.
+- In southern Viridian Forest, a tutor teaches Headbutt. Try the tree beside him for a chance at an early Aipom, Hoothoot, Heracross or Caterpie.
+- Egg cycles advance every 128 steps. New shiny rolls have odds of **1 in 512**, improving to **1 in 128** with the Shiny Charm.
+
+<details>
+<summary>See all 29 additions and a few evolution examples</summary>
+
+**Seven babies** · Budew, Chingling, Bonsly, Mime Jr., Happiny, Munchlax and Mantyke.
+
+**22 evolutions** · Ambipom, Dusknoir, Electivire, Froslass, Gallade, Glaceon, Gliscor, Honchkrow, Leafeon, Lickilicky, Magmortar, Magnezone, Mamoswine, Mismagius, Porygon-Z, Probopass, Rhyperior, Roserade, Tangrowth, Togekiss, Weavile and Yanmega.
+
+Level up Eevee in Viridian Forest for Leafeon or in the designated Icefall Cave area for Glaceon. Aipom needs Double Hit, and Mantyke needs a Remoraid in the party. [See all 29 evolution methods](releases/v1.5.0/#additional-evolution-paths).
+
+</details>
+
+### Build a team around individual moves
+
+**The physical/special split is in.** Fire Punch uses Attack and Flamethrower uses Special Attack. Summary icons show Physical, Special and Status moves. The game keeps the pre-Fairy type chart, with changes to individual Pokémon including Water/Steel Blastoise, Fire/Dragon Charizard and Bug/Dragon Flygon.
+
+- New ability options include Technician, Adaptability, Iron Fist and Skill Link. For example, Scizor can use Technician and Eevee can have Adaptability.
+- All **68 added moves** have level-up sources. The [move list](releases/v1.5.0/Moves.csv) shows which species learn each move, at what level and through which egg routes.
+- **58 reusable TMs** include the original 50 in the TM Case and eight new discs in **Bag → Items**. Find the new discs in item balls or buy them from the TM clerk on Celadon Department Store 2F. The 15 ordinary move tutors are reusable too.
+- The TM Case shows type, category, power, accuracy and effect. For seven field HMs, a compatible party member, the HM and the right badge let you use the field action without sacrificing a move slot.
+
+<details>
+<summary>See all eight new TMs, free pickups and shop prices</summary>
+
+| Disc | Move | Free pickup | Celadon price | Compatible species |
+| --- | --- | --- | ---: | ---: |
+| TM71 | Stone Edge | Victory Road | ₽6,500 | 44 |
+| TM76 | Stealth Rock | Mt. Moon | ₽4,000 | 53 |
+| TM79 | Dark Pulse | Rocket Hideout | ₽5,000 | 33 |
+| TM81 | X-Scissor | Safari Zone | ₽4,500 | 26 |
+| TM84 | Poison Jab | Pokémon Mansion | ₽4,500 | 40 |
+| TM89 | U-turn | Viridian Forest | ₽5,000 | 38 |
+| TM91 | Flash Cannon | Power Plant | ₽5,000 | 22 |
+| TM92 | Trick Room | Pokémon Tower | ₽4,000 | 48 |
+
+[Check compatibility and pickup coordinates](releases/v1.5.0/Machines.csv)
+
+</details>
+
+### Take on revised trainers
+
+Route trainers, Team Rocket, Gym Leaders, your rival, the Elite Four and the Champion have revised teams and movesets. Selected battles have different lineups based on your level. Later fights and rematches use held items, abilities, natures, IVs and EVs tailored to each Pokémon’s role. Opponents use **45 of the 68 added moves**.
+
+<details>
+<summary>Boss spoilers and complete team sheets</summary>
+
+Your rival starts with Eevee and later fields Umbreon and Electivire. Giovanni’s Viridian Gym team includes a Solid Rock Rhyperior with a Sitrus Berry, Earthquake and Stone Edge.
+
+[Browse 619 lineups](releases/v1.5.0/Teams.csv) across 593 trainer IDs. Alternate versions of the same battle count separately. [See how often each added move appears](releases/v1.5.0/TrainerMoves.csv).
+
+</details>
+
+### Train and adjust your team
+
+| Where | What you can do |
+| --- | --- |
+| Your PC | Withdraw up to 999 optional Rare Candies. Candy level limits rise with badges, from 16 before Brock to 100 after badge eight. |
+| Cerulean Pokémon Center | Relearn moves with mushrooms. Buy ₽980 vitamins, nature Mints, Ability Capsules and EV-reducing berries, or reset all EVs. Capsules switch between available standard abilities. |
+| Celadon Department Store | Stock up on stones, evolution equipment and TMs. |
+| Indigo Plateau | Buy a Bottle Cap for ₽5,000 to raise the first imperfect IV to 31, or a Gold Bottle Cap for ₽25,000 to raise all six. |
+| Around Kanto and the islands | Look for seven visible and seven hidden Big Nuggets worth ₽30,000 each. |
+
+### Spend less time in menus
+
+- Instant text is on by default. Pokémon Center healing and field move animations are faster.
+- Run indoors. Once you have Running Shoes, press **SELECT** in the START menu to toggle automatic running. Hold **B** to reverse the setting temporarily.
+- Rename a Pokémon from the party menu. Press **SELECT** in its action menu to check field HMs, or **A** on the Skills page to switch between IVs and EVs. Red and blue show nature effects.
+- Press **SELECT** during an ordinary catchable wild battle for Poké Balls. Buying regular Poké Balls in groups of ten earns one Premier Ball per ten.
+- The Items pocket holds 64 entries. When Repel wears off, you can renew it with the strongest one in your Bag. Read the sign in Pallet Town for in-game tips.
+
+### Explore beyond the League
+
+Visit Cinnabar to unlock two-way ferry travel with Vermilion. After the League, explore **31 added maps across 13 destinations** with 14 additional scripted encounters, new paths and linked vault puzzles. The legendary beasts have fixed locations, and seven returning encounters have recovery checks. The [postgame guide](docs/POSTGAME.md) keeps puzzle solutions tucked away until you want them.
 
 ## Player guides
 
-[Definitive Edition guide](releases/v1.5.0/) · [Team details](releases/v1.5.0/Teams.csv) · [FAQ](docs/FAQ.md)
+Start with the [v1.5.0 guide](releases/v1.5.0/), [evolution item locations](releases/v1.5.0/Hidden.csv), [TM compatibility](releases/v1.5.0/Machines.csv), [learnsets](releases/v1.5.0/Moves.csv) and [trainer teams](releases/v1.5.0/Teams.csv).
 
-The following reference pages cover the earlier v1.4.0 release. Use the v1.5.0 tables above for current teams and new evolutions.
+**Testing status** · Patch reconstruction and targeted emulator checks passed. A full campaign, catching all 415 on one save, older-save migration, Delta and AYN Thor still need verification. [Read the test notes](releases/v1.5.0/#test-coverage-and-limits).
+
+The following v1.4.0 references cover the original 386 and earlier mechanics. Use the v1.5.0 guide above for current odds, items, teams and additions.
 
 | I want to… | Guide |
 | --- | --- |
-| Install or troubleshoot | [Patching and checksums](docs/INSTALLATION.md) · [Known limitations](docs/KNOWN-ISSUES.md) |
 | See the main changes | [Features](docs/FEATURES.md) · [Controls, items and training](docs/ITEMS-AND-MECHANICS.md) |
 | Find a Pokémon | [All 386 routes](docs/POKEMON-AVAILABILITY.md) · [Wild encounters by map](docs/ENCOUNTERS.md) |
 | Evolve a Pokémon | [Evolution methods and fossils](docs/EVOLUTION-GUIDE.md) |
@@ -47,7 +127,7 @@ The following reference pages cover the earlier v1.4.0 release. Use the v1.5.0 t
 
 [Report a bug or suggest a change](CONTRIBUTING.md) · [Version history](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
-All of my ROM hack releases and gameplay updates are completely free. Supporting Cmill Builds is entirely optional and helps support my time, creative projects, and development efforts. No payment is required to download or play.
+FireRed386 and its updates are free. If you’d like to support my work or follow development, you can find me on Patreon.
 
 [Follow Cmill Builds on Patreon](https://www.patreon.com/c/CmillBuilds) · [Optional one-time $5 support](https://www.patreon.com/CmillBuilds/posts/support-179438358)
 

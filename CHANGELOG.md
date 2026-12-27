@@ -11,17 +11,6 @@ Find eight reusable TMs in the field or buy them at Celadon Department Store 2F.
 Added 22 evolutions and seven babies, the Preserve opening, trainer and rival updates, hidden evolution supplies, Bottle Caps, a Headbutt tree and tutor, party shortcuts, the Pallet guide and a revised Cinnabar ferry. [Installation, checksums and test coverage](releases/v1.5.0/).
 
 
-## In development • v1.5.0 Definitive Edition
-
-The next major milestone is underway and is not yet released.
-
-- Expanding the roster from 386 to 415 obtainable Pokémon: 22 evolutions and seven baby Pokémon.
-- Integrating compatible battle graphics and species presentation, alongside approved evolution methods, items, encounters and ability support.
-- Planning a full trainer-roster review across ordinary trainers, specialists, rivals, villains, Gym Leaders and endgame battles.
-- Completing in-game rendering, save, progression and gameplay verification before a definitive build is offered.
-
-This section describes development scope, not a downloadable release. The latest public patch remains v1.4.0.
-
 ## v1.4.0 • World Expansion & Collection
 
 First public release package. The cumulative BPS includes the earlier changes below.
@@ -37,7 +26,7 @@ First public release package. The cumulative BPS includes the earlier changes be
 
 ## Earlier development milestones
 
-These are milestones in the development of the cumulative build. You can install v1.4.0 directly.
+These changes are included in the current cumulative patch.
 
 | Version | Main changes |
 | --- | --- |
