@@ -1,8 +1,14 @@
 # FireRed386 · v1.5.1 Definitive Edition
 
-**[Download the latest cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps)** · [Installation and checksums](docs/INSTALLATION.md) · [Screenshots](screenshots/README.md) · [Player guides](#player-guides)
+**[Download the latest cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps)** · [Player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Definitive-Edition.zip) · [Installation and checksums](docs/INSTALLATION.md) · [Screenshots](screenshots/README.md) · [Player guides](#player-guides)
 
 **You can catch your own starter in FireRed386.** Take Bulbasaur, Charmander or Squirtle from Oak, or head into the **Pallet Research Preserve** with 30 Safari Balls. Explore 36 habitats and run from any encounter you want to pass up. The first Pokémon you catch becomes your partner for the trip through Kanto.
+
+| At Oak’s lab | First throw | Back in the lab |
+| :---: | :---: | :---: |
+| [![Prompt to catch a first partner in the Lab Sanctuary](screenshots/pallet-research-preserve/lab-sanctuary.png)](screenshots/pallet-research-preserve/lab-sanctuary.png) | [![The Sanctuary menu offers Ball or Run with 30 Safari Balls left](screenshots/pallet-research-preserve/safari-balls.png)](screenshots/pallet-research-preserve/safari-balls.png) | [![Lv. 5 Spheal is the only Pokémon in the party](screenshots/pallet-research-preserve/spheal-party.png)](screenshots/pallet-research-preserve/spheal-party.png) |
+
+[Browse all 36 Sanctuary habitats](screenshots/pallet-research-preserve/README.md) · [See Cmill’s IVs, EVs, Rename option and move categories](screenshots/README.md)
 
 FireRed386 is a single-player Pokémon FireRed hack for Game Boy Advance. You still take on Kanto’s eight Gyms, chase Team Rocket and head for the Indigo Plateau. What changes is who you can bring with you, how you train them and what’s waiting after the League.
 

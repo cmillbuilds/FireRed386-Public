@@ -2,7 +2,15 @@
 
 [Get v1.5.1](../releases/v1.5.1/README.md) · [Project home](../README.md)
 
-## A Spheal from Pallet Town
+## Catch your own starter
+
+| At Oak’s lab | First throw | Back in the lab |
+| :---: | :---: | :---: |
+| [![Prompt to catch a first partner in the Lab Sanctuary](pallet-research-preserve/lab-sanctuary.png)](pallet-research-preserve/lab-sanctuary.png) | [![The Sanctuary menu offers Ball or Run with 30 Safari Balls left](pallet-research-preserve/safari-balls.png)](pallet-research-preserve/safari-balls.png) | [![Lv. 5 Spheal is the only Pokémon in the party](pallet-research-preserve/spheal-party.png)](pallet-research-preserve/spheal-party.png) |
+
+[Explore all 36 Sanctuary habitats and the optional encounter guide](pallet-research-preserve/README.md). The lab and catch sequence comes from a separate emulator test in v1.5.1.
+
+## Cmill’s starter
 
 In the Pallet Research Preserve, the first Pokémon you catch becomes your starter. Cmill picked Spheal. Here it is at Lv. 12 in v1.5.1. Select a screenshot to view it at full size.
 

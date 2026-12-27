@@ -6,6 +6,8 @@ The title screen has new artwork. Mom gives the Running Shoes on the first trip 
 
 [Patches, checksums and test coverage](releases/v1.5.1/README.md) · [Gameplay screenshots](screenshots/README.md)
 
+**Gallery update** · [All 36 Sanctuary habitats](screenshots/pallet-research-preserve/README.md), a Spheal catch and [five playthrough screenshots](screenshots/README.md) showing IVs and EVs, party renaming, and Physical, Special and Status moves. Both v1.5.1 patches are unchanged.
+
 ## v1.5.0 TM revision · D4A94058
 
 Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
