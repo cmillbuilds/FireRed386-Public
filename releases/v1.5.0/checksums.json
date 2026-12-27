@@ -1,6 +1,6 @@
 [
   {
-    "file": "FireRed386-v1.5.0-TM-Cumulative.bps",
+    "file": "FireRed386-v1.5.0-Definitive-Edition-Cumulative.bps",
     "source": {
       "bytes": 16777216,
       "crc32": "DD88761C",
@@ -18,7 +18,7 @@
     }
   },
   {
-    "file": "FireRed386-v1.5.0-TM-9C3BED68.bps",
+    "file": "FireRed386-v1.5.0-Definitive-Edition-Upgrade-from-9C3BED68.bps",
     "source": {
       "bytes": 33554432,
       "crc32": "9C3BED68",

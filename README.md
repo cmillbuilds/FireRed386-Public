@@ -12,8 +12,8 @@ The ZIP includes two BPS patches, instructions and reference tables. **Apply onl
 
 | Your starting game | CRC32 | Patch |
 | --- | --- | --- |
-| Original FireRed USA v1.0 | `DD88761C` | [Cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-Cumulative.bps) |
-| Earlier FireRed386 v1.5.0 build | `9C3BED68` | [Upgrade BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-TM-9C3BED68.bps) |
+| Original FireRed USA v1.0 | `DD88761C` | [Cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition-Cumulative.bps) |
+| Earlier FireRed386 v1.5.0 build | `9C3BED68` | [Upgrade BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition-Upgrade-from-9C3BED68.bps) |
 
 The finished game is 32 MiB with CRC32 **`D4A94058`**. If you’re coming from v1.4.0, start with your original FireRed USA v1.0 file. Back up your battery save, start a fresh game and enable the emulator clock for time-based evolutions. No ROM is included.
 
