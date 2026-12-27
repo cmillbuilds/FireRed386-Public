@@ -1,18 +1,18 @@
-**v1.5.0 TM revision · D4A94058**
-
-Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
-
-[TM locations and compatibility](../releases/v1.5.0/Machines.csv) · [Level-up and egg moves](../releases/v1.5.0/Moves.csv) · [Trainer teams](../releases/v1.5.0/Teams.csv)
-
 # Frequently asked questions
+
+[v1.5.1 release notes and patches](../releases/v1.5.1/README.md) · CRC32 `7CB47925` · [Gameplay screenshots](../screenshots/README.md)
+
+### Why does the title screen say v1.5.0?
+
+The new artwork keeps the original version label. Check the finished game’s CRC32. `7CB47925` is v1.5.1 and `D4A94058` is the earlier v1.5.0 release.
 
 ### Is the game included?
 
-The download contains a BPS patch. You supply your own legally obtained FireRed USA v1.0 dump. [Check your file and patch it](INSTALLATION.md).
+No. The [installation guide](INSTALLATION.md) explains how to apply one BPS patch to a copy of your game.
 
 ### Why does the patcher reject my file?
 
-Extract the game from any archive and compare the original SHA-256. A game marked v1.1 or an already modified copy cannot be used. If the original matches, check the BPS hash. Never force a mismatch.
+Extract the game first. Use the cumulative patch for unmodified FireRed USA v1.0 (`DD88761C`) or the upgrade for FireRed386 v1.5.0 (`D4A94058`). Compare your input and patch with the [checksums](../releases/v1.5.1/checksums.json). Never force a mismatch.
 
 ### Why do I see a blank screen or my old game?
 
@@ -36,7 +36,7 @@ Check the badge, HM possession and compatibility. Press SELECT in the Pokémon�
 
 ### Can I retry a legendary?
 
-Leave and re-enter after a failed encounter. Birth Island requires the puzzle again. A registered catch closes the encounter. [Earlier recovery reference](POSTGAME.md#encounter-recovery); the full v1.5.0 campaign is not yet verified.
+Leave and re-enter after a failed encounter. Birth Island requires the puzzle again. A registered catch closes the encounter. [Earlier recovery reference](POSTGAME.md#encounter-recovery); the full v1.5.1 campaign is not yet verified.
 
 ### Do I need to pay or join Patreon?
 

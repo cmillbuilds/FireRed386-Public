@@ -1,12 +1,4 @@
-> **Historical reference (v1.4.0).** This page is preserved for earlier builds; it is not a complete v1.5.0 guide. For the current Definitive Edition (CRC32 `D4A94058`), use the [current release guide](../releases/v1.5.0/README.md), [trainer teams](../releases/v1.5.0/Teams.csv), [added moves](../releases/v1.5.0/Moves.csv) and [TM compatibility](../releases/v1.5.0/Machines.csv).
-
-**v1.5.0 TM revision · D4A94058**
-
-Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
-
-[TM locations and compatibility](../releases/v1.5.0/Machines.csv) · [Level-up and egg moves](../releases/v1.5.0/Moves.csv) · [Trainer teams](../releases/v1.5.0/Teams.csv)
-
-> **v1.5.0** · [Current guide](../releases/v1.5.0/) · [Trainer teams](../releases/v1.5.0/Teams.csv). The reference below covers v1.4.0.
+> **Historical reference (v1.4.0).** For v1.5.1 (`7CB47925`), see the [current guide](INSTALLATION.md) and [v1.5.1 release notes and patches](../releases/v1.5.1/README.md). The [trainer teams](../releases/v1.5.0/Teams.csv), [moves](../releases/v1.5.0/Moves.csv) and [TM compatibility](../releases/v1.5.0/Machines.csv) carry over from v1.5.0.
 
 # Boss battles and trainer teams
 

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "FireRed386-v1.5.1-Cumulative.bps",
+    "source": {
+      "bytes": 16777216,
+      "crc32": "DD88761C",
+      "sha256": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac"
+    },
+    "target": {
+      "bytes": 33554432,
+      "crc32": "7CB47925",
+      "sha256": "91e5f2e0039d7ad997618e604f6292ccf03ccd5dfc1faa84bcc03629d3f9607c"
+    },
+    "patch": {
+      "bytes": 1916412,
+      "sha256": "1faf3f565c74d3fb7cf018450f92cbc99f10c9b5a770322b47143a98553f46a1",
+      "bps_footer_crc32": "0F2393A1"
+    }
+  },
+  {
+    "file": "FireRed386-v1.5.1-Upgrade-D4A94058.bps",
+    "source": {
+      "bytes": 33554432,
+      "crc32": "D4A94058",
+      "sha256": "cb2e0c06314668d03dc7e6aada16bf659d37d1f49b007ec4a3d3112afb41171f"
+    },
+    "target": {
+      "bytes": 33554432,
+      "crc32": "7CB47925",
+      "sha256": "91e5f2e0039d7ad997618e604f6292ccf03ccd5dfc1faa84bcc03629d3f9607c"
+    },
+    "patch": {
+      "bytes": 45708,
+      "sha256": "68792d47f0c6eedecb47ae045139dc38947c2883abc3526b228cf88cf72bd5d6",
+      "bps_footer_crc32": "AF5C911A"
+    }
+  }
+]

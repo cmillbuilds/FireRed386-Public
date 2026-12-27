@@ -2,7 +2,13 @@
 
 [Latest cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps) · [Upgrade from v1.5.0](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Upgrade-D4A94058.bps) · [Checksums and QA](../releases/v1.5.1/README.md)
 
-Back up your ROM and battery save. Apply only one BPS patch using a BPS patcher. For a clean installation use FireRed USA v1.0 (CRC32 `DD88761C`); for the upgrade use released v1.5.0 (`D4A94058`). Both produce a 32 MiB ROM with CRC32 `7CB47925`. Enable the emulator clock. Fresh saves are recommended; migration is not reverified. Mom gives Running Shoes on the first downstairs visit. Historical v1.5.0 files remain in their release folder.
+Back up your ROM and battery save. Apply only one BPS patch using a BPS patcher. For a clean installation use FireRed USA v1.0 (CRC32 `DD88761C`); for the upgrade use released v1.5.0 (`D4A94058`). Both produce a 32 MiB ROM with CRC32 `7CB47925`. Enable the emulator clock. Fresh saves are recommended; migration is not reverified. Mom gives Running Shoes on the first downstairs visit. The title artwork still reads v1.5.0. Use the finished CRC32 to identify the release.
+
+[Gameplay screenshots](../screenshots/README.md) · [Input and patch hashes](../releases/v1.5.1/checksums.json)
+
+## Bringing an older save
+
+Make a separate copy of your battery save before patching. Keep the original game and save together. If you try your existing progress, load a copy of the in-game save after a cold start. Avoid resuming a save state from an earlier build.
 
 ## Eight reusable TMs
 
@@ -19,9 +25,9 @@ Look for a visible item ball in each area or buy the discs from the TM clerk on 
 | TM91 | Flash Cannon | Power Plant | ₽5,000 | 22 |
 | TM92 | Trick Room | Pokémon Tower | ₽4,000 | 48 |
 
-Machines.csv lists compatible Pokémon and pickup coordinates. Moves.csv lists all 68 added moves with level-up and egg sources. Grants.csv identifies 195 new level-up entries across 147 species. All previous level-up entries remain. The six moves previously limited to egg lists among those two routes were Seed Bomb, Leaf Storm, Zen Headbutt, After You, Stealth Rock and Power Split.
+[Machines.csv](../releases/v1.5.0/Machines.csv) lists compatible Pokémon and pickup coordinates. [Moves.csv](../releases/v1.5.0/Moves.csv) lists all 68 added moves with level-up and egg sources. [Grants.csv](../releases/v1.5.0/Grants.csv) identifies 195 new level-up entries across 147 species. All previous level-up entries remain. The six moves previously limited to egg lists among those two routes were Seed Bomb, Leaf Storm, Zen Headbutt, After You, Stealth Rock and Power Split.
 
-Teams.csv includes the updated trainer moves. Opponents have 45 of the 68 moves across the mapped lineups. TrainerMoves.csv counts assignments across variants.
+[Teams.csv](../releases/v1.5.0/Teams.csv) includes the updated trainer moves. Opponents have 45 of the 68 moves across the mapped lineups. [TrainerMoves.csv](../releases/v1.5.0/TrainerMoves.csv) counts assignments across variants.
 
 ## Starting out
 
@@ -87,7 +93,11 @@ Each of these items is sold in Celadon and has one hidden pickup. For held items
 
 ## Test coverage and limits
 
-This revision passed clean and incremental patch reconstruction. Staged GBA.js checks covered 415 species learnsets, all 3,320 new TM compatibility decisions, eight purchases, eight pickups, move teaching and 619 trainer lineups.
+Both v1.5.1 patches produced the same verified game. See the [v1.5.1 test notes](../releases/v1.5.1/README.md#test-coverage-and-limits) for the title and Running Shoes checks.
+
+### Earlier v1.5.0 testing
+
+Staged GBA.js checks covered 415 species learnsets, all 3,320 new TM compatibility decisions, eight purchases, eight pickups, move teaching and 619 trainer lineups.
 
 Earlier v1.5.0 GBA.js checks covered the title, party Rename, a Rare Candy evolution followed by reuse, nine badge states, the Indigo purchases and Gold Cap application, all 11 pickups, and ferry travel before and after saving. Tests used a disposable save, staged positions and inventory as needed.
 
@@ -95,4 +105,4 @@ The native party builder matched species and levels for 619 lineups across 593 l
 
 A full campaign, every visual transition and encounter, all 415 catches on one save, long-term saves, older-save migration, Delta and AYN Thor remain unverified. Start fresh and keep your backups.
 
-Unofficial fan project. No game image, BIOS or save is included. See CREDITS.md for artwork acknowledgments.
+Unofficial fan project. No game image, BIOS or save is included. See [credits](CREDITS.md) for artwork acknowledgments.

@@ -1,8 +1,12 @@
-# FireRed386 v1.5.0 features
+# FireRed386 v1.5.1 features
 
-The [complete feature overview](../README.md) compares Definitive Edition with the original game. For installation, the new species and evolution paths, new TMs and current testing status, see the [release guide](../releases/v1.5.0/README.md).
+[v1.5.1 release notes and patches](../releases/v1.5.1/README.md) · CRC32 `7CB47925` · [Gameplay screenshots](../screenshots/README.md)
+
+Mom gives you Running Shoes on your first trip downstairs. The new title screen still displays the v1.5.0 label. The [feature overview](../README.md) compares Definitive Edition with the original game.
 
 ## Current reference
+
+- Check IVs and EVs side by side on Pokémon Skills. Rename a Pokémon from the party menu. Check the move category beside Power.
 
 - 415 Pokédex entries, including 22 additional evolutions and seven babies.
 - Pallet Research Preserve, nine first-form starter encounters, and revised trainer lineups.

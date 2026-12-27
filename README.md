@@ -1,16 +1,16 @@
 # FireRed386 · v1.5.1 Definitive Edition
 
-> **v1.5.1 quality-of-life update:** [Cumulative BPS](releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps) · [Upgrade from D4A94058](releases/v1.5.1/FireRed386-v1.5.1-Upgrade-D4A94058.bps) · [Release notes and checksums](releases/v1.5.1/README.md)
->
-> New title artwork and Running Shoes from Mom. The v1.5.0 release and all reference data remain available below.
+**[Download the latest cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps)** · [Installation and checksums](docs/INSTALLATION.md) · [Screenshots](screenshots/README.md) · [Player guides](#player-guides)
 
-**[Download the latest cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps)** · [Installation and checksums](docs/INSTALLATION.md) · [Player guides](#player-guides)
+**You can catch your own starter in FireRed386.** Take Bulbasaur, Charmander or Squirtle from Oak, or head into the **Pallet Research Preserve** with 30 Safari Balls. Explore 36 habitats and run from any encounter you want to pass up. The first Pokémon you catch becomes your partner for the trip through Kanto.
 
 FireRed386 is a single-player Pokémon FireRed hack for Game Boy Advance. You still take on Kanto’s eight Gyms, chase Team Rocket and head for the Indigo Plateau. What changes is who you can bring with you, how you train them and what’s waiting after the League.
 
 I started with a simple goal. I wanted to catch all **386 Pokémon from the first three generations** in one game, without trading. The name stuck. Definitive Edition brings the Pokédex to **415** with seven baby Pokémon and 22 later evolutions from those same families.
 
 ## Which patch do I use?
+
+Mom gives you the Running Shoes the first time you come downstairs. The new title artwork still reads **v1.5.0**. Check the patched game’s CRC32 to confirm you’re on **v1.5.1** (`7CB47925`). [Release notes](releases/v1.5.1/README.md)
 
 The latest release provides two BPS patches. **Apply only one patch** to a copy of your game.
 
@@ -21,11 +21,23 @@ The latest release provides two BPS patches. **Apply only one patch** to a copy 
 
 The finished game is 32 MiB with CRC32 **`7CB47925`**. If you’re coming from v1.4.0, start with your original FireRed USA v1.0 file. Back up your battery save, start a fresh game and enable the emulator clock for time-based evolutions. No ROM is included.
 
+## Gameplay screenshots
+
+| IVs and EVs | Rename from the party menu |
+| :--- | :--- |
+| [![Spheal’s Pokémon Skills page with IVs and EVs side by side](screenshots/v1.5.1/spheal-iv-ev.png)](screenshots/v1.5.1/spheal-iv-ev.png) | [![Spheal’s party menu with Rename between Item and Cancel](screenshots/v1.5.1/party-rename.png)](screenshots/v1.5.1/party-rename.png) |
+| Press **A** on **Pokémon Skills** to see both values for all six stats. | Select a Pokémon outside battle, then choose **Rename** below **Item**. |
+
+| Physical · Peck | Special · Water Gun | Status · Defense Curl |
+| :--- | :--- | :--- |
+| [![Nidoran♂ using the move summary for Peck, Physical, 35 power](screenshots/v1.5.1/peck-physical.png)](screenshots/v1.5.1/peck-physical.png) | [![Spheal’s Water Gun, Special, 40 power](screenshots/v1.5.1/water-gun-special.png)](screenshots/v1.5.1/water-gun-special.png) | [![Spheal’s Defense Curl, Status, no base power](screenshots/v1.5.1/defense-curl-status.png)](screenshots/v1.5.1/defense-curl-status.png) |
+| Nidoran♂ uses Attack. | Spheal uses Special Attack. | Spheal raises its Defense. |
+
+[Open the full gallery](screenshots/README.md)
+
 ## What changes from the original FireRed?
 
-### Choose your first partner
-
-Take Bulbasaur, Charmander or Squirtle from Oak, or head into the **Pallet Research Preserve**. You get 30 Safari Balls and 36 habitats to explore. Run from anything you don’t want. Your first catch becomes your starter.
+### Find the other starters
 
 All nine Kanto, Johto and Hoenn starters also have rare wild encounters. If you picked Charmander and still want Bulbasaur, try the grass in Viridian Forest. It has a 1% encounter rate there.
 
@@ -101,8 +113,8 @@ Your rival starts with Eevee and later fields Umbreon and Electivire. Giovanni�
 ### Spend less time in menus
 
 - Instant text is on by default. Pokémon Center healing and field move animations are faster.
-- Run indoors. Once you have Running Shoes, press **SELECT** in the START menu to toggle automatic running. Hold **B** to reverse the setting temporarily.
-- Rename a Pokémon from the party menu. Press **SELECT** in its action menu to check field HMs, or **A** on the Skills page to switch between IVs and EVs. Red and blue show nature effects.
+- Mom gives you the Running Shoes at home. You can run indoors. To set your default, press **SELECT** in the START menu. Hold **B** to reverse the setting temporarily.
+- Rename a Pokémon from the party menu. Press **SELECT** in its action menu to check field HMs, or **A** on the Skills page to see IVs and EVs side by side.
 - Press **SELECT** during an ordinary catchable wild battle for Poké Balls. Buying regular Poké Balls in groups of ten earns one Premier Ball per ten.
 - The Items pocket holds 64 entries. When Repel wears off, you can renew it with the strongest one in your Bag. Read the sign in Pallet Town for in-game tips.
 
@@ -112,15 +124,15 @@ Visit Cinnabar to unlock two-way ferry travel with Vermilion. After the League, 
 
 ## Player guides
 
-Start with the [v1.5.0 guide](releases/v1.5.0/), [evolution item locations](releases/v1.5.0/Hidden.csv), [TM compatibility](releases/v1.5.0/Machines.csv), [learnsets](releases/v1.5.0/Moves.csv) and [trainer teams](releases/v1.5.0/Teams.csv).
+Start with the [v1.5.1 guide](docs/INSTALLATION.md). The gameplay tables carry over from v1.5.0. See [evolution methods](docs/INSTALLATION.md#additional-evolution-paths), [evolution item locations](releases/v1.5.0/Hidden.csv), [TM compatibility](releases/v1.5.0/Machines.csv), [learnsets](releases/v1.5.0/Moves.csv) and [trainer teams](releases/v1.5.0/Teams.csv).
 
-**Testing status** · Patch reconstruction and targeted emulator checks passed. A full campaign, catching all 415 on one save, older-save migration, Delta and AYN Thor still need verification. [Read the test notes](releases/v1.5.0/#test-coverage-and-limits).
+**Testing status** · Patch reconstruction and targeted emulator checks passed. A full campaign, catching all 415 on one save, older-save migration, Delta and AYN Thor still need verification. [Read the test notes](releases/v1.5.1/README.md#test-coverage-and-limits).
 
-**Historical references:** The following v1.4.0 references cover the original 386 and earlier mechanics. Use the v1.5.0 guide above for current odds, items, teams and additions.
+**Historical references:** The following v1.4.0 references cover the original 386 and earlier mechanics. Use the v1.5.1 guide above for current odds, items, teams and additions.
 
 | I want to… | Guide |
 | --- | --- |
-| See the main changes | [Features (v1.5.0)](docs/FEATURES.md) · [Controls, items and training (v1.5.0 plus historical notes)](docs/ITEMS-AND-MECHANICS.md) |
+| See the main changes | [Features (v1.5.1)](docs/FEATURES.md) · [Controls, items and training (v1.5.1 plus historical notes)](docs/ITEMS-AND-MECHANICS.md) |
 | Find a Pokémon | [All 386 routes](docs/POKEMON-AVAILABILITY.md) · [Wild encounters by map](docs/ENCOUNTERS.md) |
 | Evolve a Pokémon | [Evolution methods and fossils](docs/EVOLUTION-GUIDE.md) |
 | Plan a team | [Types, abilities, stats and learnsets](docs/SPECIES.md) · [Move categories](docs/MOVES.md) |

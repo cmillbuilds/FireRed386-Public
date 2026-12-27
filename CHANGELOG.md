@@ -1,11 +1,12 @@
-## v1.5.1
-
-- New static title artwork and early Running Shoes from Mom; Pewter aide removed with progression fallback retained.
-- [Latest patches and checksums](releases/v1.5.1/README.md). Full campaign and save migration testing remain open.
-
 # FireRed386 changelog
 
-**v1.5.0 TM revision · D4A94058**
+## v1.5.1 Definitive Edition · 7CB47925
+
+The title screen has new artwork. Mom gives the Running Shoes on the first trip downstairs. The Pewter aide is gone and the route trigger still advances progression. Gameplay data carries over from v1.5.0.
+
+[Patches, checksums and test coverage](releases/v1.5.1/README.md) · [Gameplay screenshots](screenshots/README.md)
+
+## v1.5.0 TM revision · D4A94058
 
 Find eight reusable TMs in the field or buy them at Celadon Department Store 2F. Use them from Bag → Items. All 68 additional moves now have level-up sources. Updated opponents use 45 of these moves.
 

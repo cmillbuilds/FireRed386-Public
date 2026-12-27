@@ -1,6 +1,17 @@
-# Controls, items and training: v1.5.0
+# Controls, items and training · v1.5.1
 
-**Current build: `D4A94058`.** For the full current item and evolution list, see the [release guide](../releases/v1.5.0/README.md).
+[v1.5.1 release notes and patches](../releases/v1.5.1/README.md) · CRC32 `7CB47925` · [Gameplay screenshots](../screenshots/README.md)
+
+## Party shortcuts and move icons
+
+- Open **Summary → Pokémon Skills** and press **A** to see IVs and EVs side by side.
+- Select a Pokémon in the party outside battle and choose **Rename** below **Item**.
+- Check the icon beside **Power** in the move summary. Peck is Physical, Water Gun is Special and Defense Curl is Status.
+- Mom gives you the Running Shoes on the first trip downstairs.
+
+## Items and training
+
+The [v1.5.0 evolution and item tables](../releases/v1.5.0/README.md) still apply.
 
 - 50 original reusable TMs remain in the TM Case; eight extra reusable TMs are used via Bag → Items. [Locations and compatibility](../releases/v1.5.0/Machines.csv).
 - Eleven new evolution items are sold in Celadon and found as hidden pickups. [Hidden locations](../releases/v1.5.0/Hidden.csv).
