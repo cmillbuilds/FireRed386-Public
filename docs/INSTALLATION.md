@@ -1,24 +1,8 @@
-[Download cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition-Cumulative.bps) · [Release files](../releases/v1.5.0/)
+# FireRed386 v1.5.1 Definitive Edition
 
-[Download the player ZIP](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.0/FireRed386-v1.5.0-Definitive-Edition.zip) · Includes both patches, instructions and reference tables. Apply only the patch matching your game.
+[Latest cumulative BPS](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Cumulative.bps) · [Upgrade from v1.5.0](https://github.com/cmillbuilds/FireRed386-Public/raw/refs/heads/main/releases/v1.5.1/FireRed386-v1.5.1-Upgrade-D4A94058.bps) · [Checksums and QA](../releases/v1.5.1/README.md)
 
-# FireRed386 v1.5.0 Definitive Edition · TM revision
-
-Cmill Builds · December 26, 2026 · Game Boy Advance
-
-## Install from FireRed USA v1.0
-
-1. Back up your game and battery save. Extract your own unmodified US revision 0 game file. Check the source below. Revision 1 and modified games need a different source.
-2. In a BPS patcher such as Floating IPS, choose Apply Patch, select `FireRed386-v1.5.0-Definitive-Edition-Cumulative.bps`, then select your clean game. Save the output with a new filename. This one patch includes the previous updates.
-3. Verify the output, start a new game in a separate save slot or folder and use in-game saves. Enable the emulator clock for time-based evolutions. Keep old save states separate. Stop if any checksum differs.
-
-| File | Bytes | CRC32 | SHA-256 |
-| --- | ---: | --- | --- |
-| FireRed USA v1.0 | 16,777,216 | DD88761C | `3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac` |
-| Cumulative BPS | 1,916,315 | See BPS footer | `917f2d96ff4dbf7d27b0a311a83dec449646cb20c8543b1ea2ed4d45a336c5a7` |
-| Patched game | 33,554,432 | D4A94058 | `cb2e0c06314668d03dc7e6aada16bf659d37d1f49b007ec4a3d3112afb41171f` |
-
-Already on the earlier v1.5.0 build with CRC32 `9C3BED68`? Apply only `FireRed386-v1.5.0-Definitive-Edition-Upgrade-from-9C3BED68.bps` to a copy of that game instead. The older `-TM-` names in previously downloaded packages are byte-identical aliases of the current Definitive Edition patches. Do not confuse them with archived builds. In particular, `FireRed386-v1.5.0-Cumulative.bps` produces the archived pre-TM build `9C3BED68`, not the current build. Use `FireRed386-v1.5.0-Definitive-Edition-Cumulative.bps` for a clean installation.
+Back up your ROM and battery save. Apply only one BPS patch using a BPS patcher. For a clean installation use FireRed USA v1.0 (CRC32 `DD88761C`); for the upgrade use released v1.5.0 (`D4A94058`). Both produce a 32 MiB ROM with CRC32 `7CB47925`. Enable the emulator clock. Fresh saves are recommended; migration is not reverified. Mom gives Running Shoes on the first downstairs visit. Historical v1.5.0 files remain in their release folder.
 
 ## Eight reusable TMs
 
