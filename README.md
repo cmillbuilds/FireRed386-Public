@@ -34,7 +34,7 @@ Reported during the developer's AYN Thor playthrough on December 27, 2026. Fixes
 | Issue | Status / workaround |
 | --- | --- |
 | Headbutt encounter freeze | High priority. Running from a wild Caterpie at a Viridian Forest Headbutt tree caused a freeze with no music. Avoid Headbutt encounters for now and save regularly. |
-| Generic battle move announcement | Growlithe in the S.S. Anne rival battle displayed “Foe GROWLITHE used a FIRE move!” instead of a specific move name. Cause under investigation. |
+| Generic battle move announcement | Reproduced for both player and opponent Pokémon. Rival Growlithe and Umbreon displayed generic FIRE and DARK move announcements. Selecting Poison Jab with the player's Nidoking against wild Electrike displayed “NIDOKING used a POISON move!” even though the move menu correctly showed Poison Jab. Newly added moves are suspected to trigger the generic type-based fallback; exact cause and affected move count remain unverified. |
 | Cinnabar ferry artwork | Reported visual regression to the earlier ferry design. |
 | Title screen artwork | Reported graphical glitch in the custom opening artwork; exact trigger not yet established. |
 | Extra TMs outside the TM Case | Known limitation, not a new bug. The eight additional reusable TMs are accessible through Bag → Items. |
