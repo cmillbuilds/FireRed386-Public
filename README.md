@@ -27,6 +27,22 @@ The latest release provides two BPS patches. **Apply only one patch** to a copy 
 
 The finished game is 32 MiB with CRC32 **`7CB47925`**. If you’re coming from v1.4.0, start with your original FireRed USA v1.0 file. Back up your battery save, start a fresh game and enable the emulator clock for time-based evolutions. No ROM is included.
 
+## Known issues in v1.5.1
+
+Reported during the developer's AYN Thor playthrough on December 27, 2026. Fixes are not yet verified.
+
+| Issue | Status / workaround |
+| --- | --- |
+| Headbutt encounter freeze | High priority. Running from a wild Caterpie at a Viridian Forest Headbutt tree caused a freeze with no music. Avoid Headbutt encounters for now and save regularly. |
+| Generic battle move announcement | Growlithe in the S.S. Anne rival battle displayed “Foe GROWLITHE used a FIRE move!” instead of a specific move name. Cause under investigation. |
+| Cinnabar ferry artwork | Reported visual regression to the earlier ferry design. |
+| Title screen artwork | Reported graphical glitch in the custom opening artwork; exact trigger not yet established. |
+| Extra TMs outside the TM Case | Known limitation, not a new bug. The eight additional reusable TMs are accessible through Bag → Items. |
+
+Rare Candy repeat-use after evolution and repeated medicine use have been confirmed fixed by the developer's playthrough. Grovyle learning Leaf Blade at level 29 is also confirmed and is not a bug.
+
+Please include your game version, emulator, location and reproduction steps when [reporting an issue](https://github.com/cmillbuilds/FireRed386-Public/issues).
+
 ## Gameplay screenshots
 
 | IVs and EVs | Rename from the party menu |
